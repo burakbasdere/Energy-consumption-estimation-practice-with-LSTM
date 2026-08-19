@@ -21,6 +21,7 @@ df_hourly_csv
 *.save
 *.h5
 *.png
+!test_prediction.png
 
 # Local tooling and operating-system files
 .vscode/
