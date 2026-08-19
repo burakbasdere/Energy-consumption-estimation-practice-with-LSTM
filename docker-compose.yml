@@ -1,0 +1,13 @@
+services:
+  lstm:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    command: python lstm/Scripts/04.py
+    volumes:
+      - .:/app
+    environment:
+      PYTHONUNBUFFERED: "1"
+      MPLBACKEND: Agg
+    tty: true

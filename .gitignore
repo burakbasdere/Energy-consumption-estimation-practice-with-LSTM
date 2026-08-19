@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+lstm/Include/
+lstm/Lib/
+lstm/share/
+lstm/pyvenv.cfg
+lstm/Scripts/*.exe
+lstm/Scripts/activate
+lstm/Scripts/activate.bat
+lstm/Scripts/Activate.ps1
+lstm/Scripts/deactivate.bat
+__pycache__/
+*.py[cod]
+
+# Local data and generated pipeline artifacts
+household_power_consumption.txt
+individual+household+electric+power+consumption/
+*.zip
+df_hourly_csv
+*.npy
+*.save
+*.h5
+*.png
+
+# Local tooling and operating-system files
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
